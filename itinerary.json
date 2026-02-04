@@ -1,0 +1,45 @@
+
+
+{
+"tripName": "Over the pond",
+    
+    "traveller": {
+    "name": "Assata",
+    "contact": {
+         "email": "assata@hotmail.goo",
+         "phone": "314-456-7890"
+         }
+     },
+    "destinations": [
+       {
+        "location": "Ireland",
+        "arrivalDate": "2027-01-15",
+        "departureDate": "2027-01-25",
+        "activities": [
+              {
+                   "title": "driving the Wild Atlantic way",
+                   "time": "10am"
+               },
+                 {
+                   "title": "kissing the blarney stone",
+                   "time": "1pm"
+               }
+         ]
+       },
+        {
+        "location": "Iceland",
+        "arrivalDate": "2027-02-15",
+        "departureDate": "2027-02-25",
+        "activities": [
+              {
+                   "title": "relaxing in a geothermal spa",
+                   "time": "10am"
+               },
+                 {
+                   "title": "exploring volcanic landscapes",
+                   "time": "1pm"
+               }
+         ]
+       }
+   ]
+}
