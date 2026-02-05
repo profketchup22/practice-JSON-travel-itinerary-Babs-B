@@ -24,7 +24,11 @@
                    "title": "kissing the blarney stone",
                    "time": "1pm"
                }
-         ]
+         ],
+          "transportation": {
+          "mode": ["flight", "cab"],
+          "cost": 7000
+         }
        },
         {
         "location": "Iceland",
@@ -39,7 +43,30 @@
                    "title": "exploring volcanic landscapes",
                    "time": "1pm"
                }
-         ]
+         ],
+          "transportation": {
+          "mode": ["flight", "bus"],
+          "cost": 6000
+         }
+       },
+       {
+         "location": "Antarctica",
+          "arrivalDate": "2027-03-10",
+          "departureDate": "2027-06-18",
+          "activities": [
+              {
+                   "title": "Wildlife Watching",
+                   "time": "7am"
+               },
+                 {
+                   "title": "Science Exploration Expedition",
+                   "time": "11am"
+               }
+         ],
+         "transportation": {
+          "mode": ["flight", "ship"],
+          "cost": 33000
+         }
        }
    ]
 }
